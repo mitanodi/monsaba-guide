@@ -101,6 +101,16 @@ const blankPlayerSettings = () => ({
   2: { slotLimitPlusOne: false, levelCapPlusOne: false }
 });
 const blankPlayerChips = () => ({ 1: [], 2: [] });
+// Published English names in the S5 Pioneer preview: https://monsaba.com/wiki/update-0541
+export const ZOMBIE_PROTOCOLS = Object.freeze({
+  standard: 'Standard Protocols', 'might-of-many': 'Might of Many', 'pack-light': 'Pack Light',
+  'aggressive-therapy': 'Aggressive Therapy', 'shield-powered': 'Shield-Powered', 'boss-focus': 'Boss Focus',
+  'top-contender': 'Top Contender', 'water-ban': 'Water Ban', 'fire-ban': 'Fire Ban',
+  'grass-ban': 'Grass Ban', 'rock-ban': 'Rock Ban', 'lightning-ban': 'Lightning Ban'
+});
+export const protocolLabel = (locale) => locale === 'ja' ? 'プロトコル' : locale === 'zh-CN' ? '协议' : 'Protocol';
+const validProtocol = (id) => typeof id === 'string' && Object.hasOwn(ZOMBIE_PROTOCOLS, id);
+const sanitizeProtocols = (value) => Object.fromEntries(PLAYER_IDS.map((id) => [id, validProtocol(value?.[id]) ? value[id] : null]));
 
 export function emptyTeam() {
   return {
@@ -112,6 +122,7 @@ export function emptyTeam() {
     slots: Array(TEAM_SLOTS).fill(null),
     playerSettings: blankPlayerSettings(),
     chips: blankPlayerChips(),
+    protocols: sanitizeProtocols(),
     challenge: { difficulty: null, seasonId: null, highestRound: null, cleared: null, tags: [] },
     createdAt: null,
     updatedAt: null
@@ -289,6 +300,7 @@ export function sanitizeTeam(value, families) {
     slots,
     playerSettings,
     chips: mode === 'zombie' ? sanitizePlayerChips(value?.chips) : blankPlayerChips(),
+    protocols: sanitizeProtocols(mode === 'zombie' ? value?.protocols : null),
     challenge: sanitizeChallenge(value?.challenge),
     createdAt: validDate(value?.createdAt),
     updatedAt: validDate(value?.updatedAt)
@@ -573,6 +585,8 @@ export function encodeTeam(team, families, chips = []) {
     compact.l = 0;
   if (playerChips.some((items) => items.length))
     compact.p = playerChips;
+  if (PLAYER_IDS.some((id) => clean.protocols[id]))
+    compact.z = PLAYER_IDS.map((id) => clean.protocols[id]);
   if (hasChallenge)
     compact.x = [challenge.difficulty, challenge.seasonId, challenge.highestRound, challenge.cleared, challenge.tags];
   return toBase64Url(JSON.stringify(compact));
@@ -678,6 +692,7 @@ function decodeV4(parsed, families, chips) {
     slots,
     playerSettings,
     chips: playerChips,
+    protocols: Array.isArray(parsed.z) ? Object.fromEntries(PLAYER_IDS.map((id, index) => [id, parsed.z[index]])) : undefined,
     challenge
   };
   const clean = sanitizeTeam(raw, families);
@@ -833,6 +848,7 @@ export function teamText(team, families, locale = globalThis.document?.body?.dat
 
     const breakdown = locale === 'en' ? `${tata} Tata + ${flexCount} flex` : locale === 'zh-CN' ? `${tata}只塔塔＋${flexCount}个自由位置` : `タタ${tata}体＋自由枠${flexCount}`;
 
+    if (team.mode === 'zombie' && validProtocol(team.protocols?.[id])) names.unshift(`${protocolLabel(locale)}: ${ZOMBIE_PROTOCOLS[team.protocols[id]]}`);
     return `${prefix}${breakdown}/${playerLimit(team, id)}枠${names.length ? ` [${names.join(' / ')}]` : ''}`;
 
   }).join(' · ');

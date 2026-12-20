@@ -8,7 +8,7 @@ import {
   emptyTeam, cloneTeam, sanitizeTeam, loadTeams, loadDraft, saveDraft, saveTeamList, upsertTeam, loadModeDrafts, saveModeDrafts, switchModeDraft,
   placementIssue, placeMember, randomPlacementIndex, copyMemberToPlayer, togglePlayerChip, removeMember, moveMember, setPlayerUnlock, playerCount, playerLimit, activePlayerIds,
   levelLimit, encodeTeam, decodeTeam, teamText, stageImageFor, formationExportTitle, formationContextLabel, BOSS_RALLY_OPTIONS, DOJO_OPTIONS,
-  FREE_SLOT_KIND, freeSlot, freeSlotCount, tataCount, PICKER_POSITIONS, pickerOrder
+  FREE_SLOT_KIND, freeSlot, freeSlotCount, tataCount, PICKER_POSITIONS, pickerOrder, ZOMBIE_PROTOCOLS, protocolLabel
 } from './team-core.js';
 
 const $ = (selector) => document.querySelector(selector);
@@ -510,6 +510,34 @@ function renderBoard() {
   $('#team-redo').disabled = !redoStack.length;
 }
 
+function renderProtocols() {
+  let node = $('#team-zr-protocols');
+  if (!node) {
+    node = document.createElement('div');
+    node.id = 'team-zr-protocols';
+    node.className = 'tool-toolbar';
+    $('#team-chip-settings').closest('details').before(node);
+    node.addEventListener('change', (event) => {
+      const id = Number(event.target.dataset.protocolPlayer);
+      const value = event.target.value;
+      if (team.mode !== 'zombie' || !PLAYER_IDS.includes(id) || (value && !Object.hasOwn(ZOMBIE_PROTOCOLS, value))) return;
+      const next = cloneTeam(team, families);
+      next.protocols[id] = value || null;
+      commit(next);
+      node.querySelector('[data-protocol-player="' + id + '"]')?.focus();
+    });
+  }
+  node.hidden = team.mode !== 'zombie';
+  node.style.display = node.hidden ? 'none' : '';
+  if (node.hidden) return;
+  const unset = locale === 'en' ? 'Not selected' : locale === 'zh-CN' ? '未选择' : '未選択';
+  node.innerHTML = PLAYER_IDS.map((id) => {
+    const options = Object.entries(ZOMBIE_PROTOCOLS).map(([key, name]) =>
+      '<option value="' + key + '"' + (team.protocols[id] === key ? ' selected' : '') + '>' + esc(name) + '</option>').join('');
+    return '<label class="grow">P' + id + ' ' + protocolLabel(locale) + '<select data-protocol-player="' + id + '"><option value="">' + unset + '</option>' + options + '</select></label>';
+  }).join('');
+}
+
 function renderPlayerSettings() {
   $('#team-player-settings').innerHTML = activePlayerIds(team).map((id) => {
     const slotSetting = team.mode === 'zombie' ? `<label for="${settingId(id, 'slotLimitPlusOne')}" title="${esc(locale === 'ja' ? 'ゲーム内で配置上限+1を取得済みの場合だけON' : COPY.slotUnlock)}"><input id="${settingId(id, 'slotLimitPlusOne')}" type="checkbox" data-player-unlock="${id}" data-setting="slotLimitPlusOne" ${team.playerSettings[id].slotLimitPlusOne ? 'checked' : ''}> ${esc(COPY.slotUnlock)}</label>` : '';
@@ -803,6 +831,8 @@ function renderAll() {
   renderModeDetails();
 
   renderPlayerSettings();
+
+  renderProtocols();
 
   renderPlacementControls();
 
@@ -1154,7 +1184,8 @@ async function exportImage() {
     return { chip, lines: wrapCanvasLabel(context, chipName(chip), chipCardWidth - 8) };
   })) : [];
   const chipLabelRows = Math.max(1, ...chipPlayers.flat().map(({ lines }) => lines.length));
-  const chipPanelHeight = 208 + chipLabelRows * 26;
+  const protocolOffset = isZombie && PLAYER_IDS.some((id) => team.protocols[id]) ? 34 : 0;
+  const chipPanelHeight = 208 + chipLabelRows * 26 + protocolOffset;
   // Reset height on every export so a later non-ZR image keeps its original size.
   canvas.height = isZombie ? chipPanelY + chipPanelHeight + 80 : 1450;
   context.fillStyle = '#101522';
@@ -1302,16 +1333,20 @@ async function exportImage() {
       context.fillStyle = '#f8fafc';
       context.font = '700 28px sans-serif';
       context.fillText(`P${id}  ${COPY.chips}`, x + 38, chipPanelY + 42);
+      if (protocolOffset && team.protocols[id]) {
+        context.font = '600 22px sans-serif';
+        context.fillText(`${protocolLabel(locale)}: ${ZOMBIE_PROTOCOLS[team.protocols[id]]}`, x + 18, chipPanelY + 75, chipPanelWidth - 36);
+      }
       context.textAlign = 'center';
       context.font = '600 20px sans-serif';
       const selectedChips = chipPlayers[playerIndex];
       if (!selectedChips.length) {
         context.fillStyle = '#cbd5e1';
-        context.fillText(emptyLabel, x + chipPanelWidth / 2, chipPanelY + 130);
+        context.fillText(emptyLabel, x + chipPanelWidth / 2, chipPanelY + 130 + protocolOffset);
       }
       for (const [chipIndex, { chip, lines }] of selectedChips.entries()) {
         const centerX = x + 16 + chipCardWidth * (chipIndex + 0.5);
-        const iconY = chipPanelY + 64;
+        const iconY = chipPanelY + 64 + protocolOffset;
         if (chip?.icon) {
           const image = new Image();
           image.src = chip.icon;
