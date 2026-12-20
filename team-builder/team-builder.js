@@ -2428,6 +2428,11 @@ function bind() {
     if (!['zombie', 'normal', 'dojo'].includes(team.mode))
       return;
 
+    if (team.mode === 'zombie' && Object.values(team.protocols).some(Boolean)) {
+      setStatus(locale === 'en' ? 'Use a share link for formations with protocols.' : locale === 'zh-CN' ? '带协议的阵容请使用分享链接。' : 'プロトコル付きの編成は共有リンクを使ってください。', true);
+      return;
+    }
+
     if (team.mode === 'dojo' && !DOJO_OPTIONS.includes(team.context.dojoAttribute)) {
       setStatus(locale === 'en' ? 'Choose a dojo attribute before publishing.' : locale === 'zh-CN' ? '发布前请选择道场属性。' : '投稿する道場の属性を選んでください。', true);
       document.querySelector('[data-team-context="dojoAttribute"]')?.focus();

@@ -172,6 +172,18 @@ async function rejectsCode(promise, code) {
   await assert.rejects(promise, (error) => error instanceof CommunityError && error.code === code);
 
 }
+test('does not file protocol formations under Season 1 and accepts legacy builds', async () => {
+  const { service, store, team, body } = fixture();
+  for (const player of [1, 2]) {
+    const withProtocol = { ...team, protocols: { [player]: 'boss-focus' } };
+    const formationCode = encodeTeam(withProtocol, families, chips);
+    await rejectsCode(service.create({ ...body, formationCode }, '192.0.2.42'), 'PROTOCOL_SEASON_MISMATCH');
+  }
+  assert.equal(store.builds.size, 0);
+  await service.create(body, '192.0.2.42');
+  assert.equal(store.builds.size, 1);
+});
+
 const compact = (value) => Buffer.from(JSON.stringify({ v: 4, m: 2, u: 0, s: [[0, 0, 1, 1, 1]], ...value })).toString('base64url');
 
 test('投稿・一覧・詳細は公開項目だけを返す', async () => {
