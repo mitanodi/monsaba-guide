@@ -89,7 +89,7 @@ test('all four Hikoko forms survive Team Builder sharing while legacy encodings 
   assert.equal(encodeTeam(old,db.families,chips),encodeTeam(old,db.families.filter(f=>f.id!=='hikoko'),chips));
 });
 test('Tier Maker expands only opted-in stages and keeps every legacy card and draft ID',()=>{
-  const original=db.families.filter(f=>f.id!=='hikoko');
+  const original=db.families.filter(f=>!f.tierMakerStages);
   const roster=expandMakerStages(db.families),newCards=roster.filter(f=>f.makerFamilyId==='hikoko');
   assert.deepEqual(roster.filter(f=>!f.makerFamilyId).map(f=>f.id),original.map(f=>f.id));
   assert.deepEqual(newCards.map(f=>f.id),['hikoko','hikoko-t2','hikoko-t3','hikoko-t4']);

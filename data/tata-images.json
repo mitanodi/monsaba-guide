@@ -13,14 +13,15 @@
     "wikiAssetScope": "Game character artwork from the explicitly requested Wiki; no Wiki screenshots, branding or derivative illustrations."
   },
   "counts": {
-    "families": 70,
-    "forms": 258,
-    "verifiedForms": 256,
-    "pendingForms": 2,
+    "families": 72,
+    "forms": 266,
+    "verifiedForms": 257,
+    "pendingForms": 9,
     "officialCreatorAssetForms": 224,
     "userProvidedPdfForms": 12,
     "userProvidedImageForms": 8,
-    "publicWikiGameAssetForms": 12
+    "publicWikiGameAssetForms": 12,
+    "officialCreatorAssetUpdateForms": 1
   },
   "officialPendingReview": {
     "status": "official_team_checking",
@@ -6466,6 +6467,130 @@
         "optimizedPath": "/assets/tata-wiki/hikoko/t1-512.webp",
         "verifiedAt": "2026-11-20"
       }
+    },
+    {
+      "order": 71,
+      "familyId": "papitsu",
+      "familyDisplay": "パピツ",
+      "attribute": "岩",
+      "stage1": {
+        "stage": 1,
+        "name": "パピツ",
+        "src": "/assets/official/tata/papitsu/t1-512.webp",
+        "srcset": "/assets/official/tata/papitsu/t1-256.webp 256w, /assets/official/tata/papitsu/t1-512.webp 512w",
+        "sizes": "(max-width: 600px) 44vw, 256px",
+        "width": 512,
+        "height": 512,
+        "status": "verified",
+        "sha256": "5dfda0163096ab590e2f5ffc2f84db59b82035d944822b5877c3d9919e0c4729",
+        "sourceType": "official_creator_asset_update",
+        "sourceSha256": "c5d98bd34a3ad356fde2f082fd9c3c844f53386448c60cbf35c9979b54f15cd1",
+        "sourceUrl": "https://drive.google.com/file/d/1uoeVLFmf9nn1kjZz2jx-m-1U2wMA19f6/view",
+        "evidenceManifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "evidenceRecord": "papitsu:T1",
+        "verifiedAt": "2026-12-25"
+      },
+      "forms": [
+        {
+          "stage": 1,
+          "name": "パピツ",
+          "src": "/assets/official/tata/papitsu/t1-512.webp",
+          "srcset": "/assets/official/tata/papitsu/t1-256.webp 256w, /assets/official/tata/papitsu/t1-512.webp 512w",
+          "sizes": "(max-width: 600px) 44vw, 256px",
+          "width": 512,
+          "height": 512,
+          "status": "verified",
+          "sha256": "5dfda0163096ab590e2f5ffc2f84db59b82035d944822b5877c3d9919e0c4729",
+          "sourceType": "official_creator_asset_update",
+          "sourceSha256": "c5d98bd34a3ad356fde2f082fd9c3c844f53386448c60cbf35c9979b54f15cd1",
+          "sourceUrl": "https://drive.google.com/file/d/1uoeVLFmf9nn1kjZz2jx-m-1U2wMA19f6/view",
+          "evidenceManifest": "data/wiki-tata-evidence-2026-12-25.json",
+          "evidenceRecord": "papitsu:T1",
+          "verifiedAt": "2026-12-25"
+        },
+        {
+          "stage": 2,
+          "name": "ワンピツ",
+          "src": null,
+          "status": "pending",
+          "reason": "official_image_not_obtained",
+          "verifiedAt": "2026-12-25",
+          "fallback": "none"
+        },
+        {
+          "stage": 3,
+          "name": "ペンシロング",
+          "src": null,
+          "status": "pending",
+          "reason": "official_image_not_obtained",
+          "verifiedAt": "2026-12-25",
+          "fallback": "none"
+        },
+        {
+          "stage": 4,
+          "name": "ダックスカール",
+          "src": null,
+          "status": "pending",
+          "reason": "official_image_not_obtained",
+          "verifiedAt": "2026-12-25",
+          "fallback": "none"
+        }
+      ]
+    },
+    {
+      "order": 72,
+      "familyId": "sherupa",
+      "familyDisplay": "シェルパ",
+      "attribute": "水",
+      "stage1": {
+        "stage": 1,
+        "name": "シェルパ",
+        "src": "/assets/tata-image-pending.svg",
+        "status": "pending",
+        "reason": "official_image_not_obtained",
+        "verifiedAt": "2026-12-25",
+        "width": 512,
+        "height": 512,
+        "fallback": "none"
+      },
+      "forms": [
+        {
+          "stage": 1,
+          "name": "シェルパ",
+          "src": null,
+          "status": "pending",
+          "reason": "official_image_not_obtained",
+          "verifiedAt": "2026-12-25",
+          "fallback": "none"
+        },
+        {
+          "stage": 2,
+          "name": "パルーチェ",
+          "src": null,
+          "status": "pending",
+          "reason": "official_image_not_obtained",
+          "verifiedAt": "2026-12-25",
+          "fallback": "none"
+        },
+        {
+          "stage": 3,
+          "name": "ソプラリア",
+          "src": null,
+          "status": "pending",
+          "reason": "official_image_not_obtained",
+          "verifiedAt": "2026-12-25",
+          "fallback": "none"
+        },
+        {
+          "stage": 4,
+          "name": "オペラグーナ",
+          "src": null,
+          "status": "pending",
+          "reason": "official_image_not_obtained",
+          "verifiedAt": "2026-12-25",
+          "fallback": "none"
+        }
+      ]
     }
   ]
 }

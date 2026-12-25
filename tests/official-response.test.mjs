@@ -15,19 +15,20 @@ test('official pending Tata review remains a subset of all unresolved forms', ()
   const review = images.officialPendingReview.forms
     .map((form) => `${form.familyId}:T${form.stage}`).sort();
   assert.deepEqual(images.counts, {
-    families: 70,
-    forms: 258,
-    verifiedForms: 256,
-    pendingForms: 2,
+    families: 72,
+    forms: 266,
+    verifiedForms: 257,
+    pendingForms: 9,
     officialCreatorAssetForms: 224,
     userProvidedPdfForms: 12,
     userProvidedImageForms: 8,
-    publicWikiGameAssetForms: 12
+    publicWikiGameAssetForms: 12,
+    officialCreatorAssetUpdateForms: 1
   });
   assert.equal(images.officialPendingReview.status, 'official_team_checking');
   assert.equal(images.officialPendingReview.asOf, '2026-09-05');
   assert.ok(review.every((item) => pending.includes(item)));
-  assert.equal(pending.length, 2);
+  assert.equal(pending.length, 9);
   assert.equal(review.length, 1);
 });
 test('event display names and official inquiry states are explicit', () => {

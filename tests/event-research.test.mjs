@@ -219,8 +219,8 @@ test('event research dates agree in every locale and sitemap', () => {
 test('Treasure Hunt uses the shared localized footer totals', () => {
   const expected = [
     ['events/treasure-hunt/index.html', '70系統 / 258体'],
-    ['en/events/treasure-hunt/index.html', '70 families / 258 Tatari'],
-    ['zh-cn/events/treasure-hunt/index.html', '70 个系列 / 258 个 Tatari']
+    ['en/events/treasure-hunt/index.html', '72 families / 266 Tatari'],
+    ['zh-cn/events/treasure-hunt/index.html', '72 个系列 / 266 个 Tatari']
   ];
   for (const [relative, footerMeta] of expected) {
     const html = read(relative);

@@ -110,8 +110,8 @@ test('ZR P2, chips and Lv8 survive Normal mode and return after reload', () => {
 });
 
 test('データIntegrityは70系統・258体', () => {
-  assert.equal(families.length, 70);
-  assert.equal(families.flatMap((family) => family.evolutions).length, 258);
+  assert.equal(families.length, 72);
+  assert.equal(families.flatMap((family) => family.evolutions).length, 266);
   assert.deepEqual(new Set(families.map((family) => family.attribute)), new Set(['草', '水', '火', '雷', '岩']));
 });
 

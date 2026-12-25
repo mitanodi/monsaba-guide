@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-10-10",
-  "familyCount": 70,
+  "familyCount": 72,
   "source": {
     "sourceType": "public_wiki",
     "sourceName": "モンスターサバイバル@wiki 進化条件一覧・個別タタ",
@@ -4931,6 +4931,110 @@
             "進化条件"
           ],
           "evidence": "data/wiki-tata-evidence-2026-11-20.json"
+        }
+      ]
+    },
+    {
+      "familyId": "papitsu",
+      "familyName": "パピツ",
+      "attribute": "岩",
+      "conditions": [
+        {
+          "stage": 2,
+          "tataName": "ワンピツ",
+          "condition": "進化条件のゲーム内照合待ち",
+          "status": "pending",
+          "needsHumanVerification": true,
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+          "checkedAt": "2026-12-25",
+          "confirmedParts": [],
+          "pendingFields": [
+            "進化条件"
+          ],
+          "evidence": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 3,
+          "tataName": "ペンシロング",
+          "condition": "進化条件のゲーム内照合待ち",
+          "status": "pending",
+          "needsHumanVerification": true,
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+          "checkedAt": "2026-12-25",
+          "confirmedParts": [],
+          "pendingFields": [
+            "進化条件"
+          ],
+          "evidence": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 4,
+          "tataName": "ダックスカール",
+          "condition": "進化条件のゲーム内照合待ち",
+          "status": "pending",
+          "needsHumanVerification": true,
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+          "checkedAt": "2026-12-25",
+          "confirmedParts": [],
+          "pendingFields": [
+            "進化条件"
+          ],
+          "evidence": "data/wiki-tata-evidence-2026-12-25.json"
+        }
+      ]
+    },
+    {
+      "familyId": "sherupa",
+      "familyName": "シェルパ",
+      "attribute": "水",
+      "conditions": [
+        {
+          "stage": 2,
+          "tataName": "パルーチェ",
+          "condition": "進化条件のゲーム内照合待ち",
+          "status": "pending",
+          "needsHumanVerification": true,
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+          "checkedAt": "2026-12-25",
+          "confirmedParts": [],
+          "pendingFields": [
+            "進化条件"
+          ],
+          "evidence": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 3,
+          "tataName": "ソプラリア",
+          "condition": "進化条件のゲーム内照合待ち",
+          "status": "pending",
+          "needsHumanVerification": true,
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+          "checkedAt": "2026-12-25",
+          "confirmedParts": [],
+          "pendingFields": [
+            "進化条件"
+          ],
+          "evidence": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 4,
+          "tataName": "オペラグーナ",
+          "condition": "進化条件のゲーム内照合待ち",
+          "status": "pending",
+          "needsHumanVerification": true,
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+          "checkedAt": "2026-12-25",
+          "confirmedParts": [],
+          "pendingFields": [
+            "進化条件"
+          ],
+          "evidence": "data/wiki-tata-evidence-2026-12-25.json"
         }
       ]
     }

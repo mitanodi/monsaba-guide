@@ -72,6 +72,14 @@ for (const family of dbFamilies) {
         expect(fs.existsSync(path.join(root, candidate.slice(1))), `${family.id} T${evolution.stage}: srcset file missing ${candidate}`);
       }
     }
+    if (form.sourceType === 'official_creator_asset_update') {
+      const manifest = readJson(form.evidenceManifest);
+      const record = manifest.records.find(row => row.recordId === form.evidenceRecord);
+      expect(record?.imageEvidence?.sourceType === 'official_creator_asset_update', `${family.id}: updated official source evidence missing`);
+      expect(record?.imageEvidence?.sourceSha256 === form.sourceSha256 && /^[a-f0-9]{64}$/.test(form.sourceSha256), `${family.id}: updated official original hash mismatch`);
+      expect(record?.stage === evolution.stage && record?.name === evolution.name, `${family.id}: updated official stage mismatch`);
+      for (const candidate of form.srcset.match(/\/assets\/[^ ]+/g) || []) expect(fs.existsSync(path.join(root, candidate.slice(1))), `${family.id}: updated official responsive image missing`);
+    }
     const formFile = path.join(root, form.src.replace(/^\//, ''));
     expect(fs.existsSync(formFile), `${family.id} T${evolution.stage}: verified file missing`);
     if (fs.existsSync(formFile)) {

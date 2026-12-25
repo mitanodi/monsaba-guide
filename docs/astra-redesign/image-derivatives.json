@@ -516,5 +516,12 @@
     "bytes": 4616,
     "source": "assets/tata-wiki/hikoko/t1-512.webp",
     "sourceSha256": "de61d1c3c3741d5d847b13ca3fbd81ccee9dc74c56600c511a2fe12433f8d176"
+  },
+  {
+    "file": "assets/astra/papitsu-128.webp",
+    "width": 128,
+    "bytes": 3520,
+    "source": "assets/official/tata/papitsu/t1-512.webp",
+    "sourceSha256": "5dfda0163096ab590e2f5ffc2f84db59b82035d944822b5877c3d9919e0c4729"
   }
 ]

@@ -13,6 +13,8 @@ const images = json('data/tata-images.json');
 const tatari = json('data/tatari.json');
 const sourceMap = json('data/official-assets/tata-source-map.json');
 const expectedPending = [
+  'papitsu:T2', 'papitsu:T3', 'papitsu:T4',
+  'sherupa:T1', 'sherupa:T2', 'sherupa:T3', 'sherupa:T4',
   'sukedako:T4',
   'tsubaruka:T4'
 ];
@@ -21,12 +23,12 @@ const forms = images.families.flatMap((family) => family.forms.map((form) => ({ 
 const official = forms.filter((form) => form.sourceType === 'official_creator_asset');
 const pending = forms.filter((form) => form.status === 'pending');
 
-test('all 258 Tata forms have one stage-correct mapping with two expected pending', () => {
-  assert.equal(forms.length, 258);
-  assert.equal(new Set(forms.map((form) => `${form.familyId}:T${form.stage}`)).size, 258);
+test('all 266 Tata forms have one stage-correct mapping with nine expected pending', () => {
+  assert.equal(forms.length, 266);
+  assert.equal(new Set(forms.map((form) => `${form.familyId}:T${form.stage}`)).size, 266);
   assert.equal(official.length, 224);
   assert.deepEqual(pending.map((form) => `${form.familyId}:T${form.stage}`).sort(), expectedPending);
-  assert.equal(forms.filter((form) => form.status === 'verified' && form.sourceType !== 'official_creator_asset').length, 32);
+  assert.equal(forms.filter((form) => form.status === 'verified' && !form.sourceType.startsWith('official_creator_asset')).length, 32);
   assert.equal(forms.find((form) => form.familyId === 'pakuma' && form.stage === 1).src, '/assets/tata-provided/pakuma/t1-512.webp');
 });
 test('official source mapping has no duplicate, stage mismatch, fallback, or missing optimized file', async () => {

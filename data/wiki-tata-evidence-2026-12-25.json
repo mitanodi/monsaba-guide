@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-25",
+  "sourceType": "public_wiki_name",
+  "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+  "scope": "ゲーム版で追加確認された2系統の日本語名と外部攻略資料の数値。パピツT1は公式Creator Assetsの素材。残る7形態は画像未取得。Wiki画像は転載していない。",
+  "records": [
+    {
+      "recordId": "papitsu:T1",
+      "familyId": "papitsu",
+      "stage": 1,
+      "name": "パピツ",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.53.2",
+      "imageStatus": "verified",
+      "imageEvidence": {
+        "sourceType": "official_creator_asset_update",
+        "sourceFilename": "パピツ_Sharpup.png",
+        "sourceUrl": "https://drive.google.com/file/d/1uoeVLFmf9nn1kjZz2jx-m-1U2wMA19f6/view",
+        "sourceSha256": "c5d98bd34a3ad356fde2f082fd9c3c844f53386448c60cbf35c9979b54f15cd1",
+        "sourceWidth": 400,
+        "sourceHeight": 400,
+        "checkedAt": "2026-12-25",
+        "permissionEvidence": "docs/evidence/official-response-2026-09-05.md",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "papitsu:T1"
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "recordId": "papitsu:T2",
+      "familyId": "papitsu",
+      "stage": 2,
+      "name": "ワンピツ",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.53.2",
+      "imageStatus": "pending",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "recordId": "papitsu:T3",
+      "familyId": "papitsu",
+      "stage": 3,
+      "name": "ペンシロング",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.53.2",
+      "imageStatus": "pending",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "recordId": "papitsu:T4",
+      "familyId": "papitsu",
+      "stage": 4,
+      "name": "ダックスカール",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.53.2",
+      "imageStatus": "pending",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "recordId": "sherupa:T1",
+      "familyId": "sherupa",
+      "stage": 1,
+      "name": "シェルパ",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.54.1",
+      "imageStatus": "pending",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "recordId": "sherupa:T2",
+      "familyId": "sherupa",
+      "stage": 2,
+      "name": "パルーチェ",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.54.1",
+      "imageStatus": "pending",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "recordId": "sherupa:T3",
+      "familyId": "sherupa",
+      "stage": 3,
+      "name": "ソプラリア",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.54.1",
+      "imageStatus": "pending",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "recordId": "sherupa:T4",
+      "familyId": "sherupa",
+      "stage": 4,
+      "name": "オペラグーナ",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+      "officialRelease": "https://apps.apple.com/jp/app/id6741567125",
+      "version": "0.54.1",
+      "imageStatus": "pending",
+      "checkedAt": "2026-12-25"
+    }
+  ]
+}

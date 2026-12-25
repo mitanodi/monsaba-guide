@@ -30,6 +30,14 @@ const hasWikiImageEvidence = (evidence, row) => {
     && evidence.recordId === formKey(row.familyId, row.stage)
     && /^[a-f0-9]{64}$/.test(evidence.sourceSha256 || '');
 };
+const hasWikiNameOnlyEvidence = (evidence, row) => {
+  const pages = { papitsu: 191, sherupa: 198 };
+  return evidence?.sourceType === 'public_wiki_name' && Boolean(pages[row.familyId])
+    && evidence.sourceUrl === `https://w.atwiki.jp/monstersurvival/pages/${pages[row.familyId]}.html`
+    && evidence.manifest === 'data/wiki-tata-evidence-2026-12-25.json'
+    && evidence.recordId === formKey(row.familyId, row.stage)
+    && evidence.checkedAt === '2026-12-25';
+};
 const hasExternalNameEvidence = (evidence) => {
   try {
     const url = new URL(evidence?.url);
@@ -120,7 +128,7 @@ export function validateTataNameSources({ source, tatari, skills, generatedHtml 
     if (isSupplemental(row) && (row.confidence !== 'pending-official'
       || !(hasOfficialStoreEvidence(row.japaneseEvidence)
         || hasUserImageEvidence(row.japaneseEvidence, row)
-        || hasWikiImageEvidence(row.japaneseEvidence, row)
+        || hasWikiImageEvidence(row.japaneseEvidence, row) || hasWikiNameOnlyEvidence(row.japaneseEvidence, row)
         || (exactString(row.japaneseEvidence?.manifest)
           && Number.isInteger(row.japaneseEvidence?.sourcePage) && row.japaneseEvidence.sourcePage >= 1)))) {
       fail('invalidDocuments', 'Invalid supplemental Tata evidence', { family: row.familyId, stage: row.stage });

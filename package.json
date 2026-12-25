@@ -109,7 +109,7 @@
     "test:tier-maker": "node --test tests/tier-maker.test.mjs",
     "generate:update-articles": "node scripts/generate-update-articles.mjs",
     "test:update-articles": "node --test tests/update-articles.test.mjs",
-    "test:wiki-tata": "node --test tests/wiki-tata-assets.test.mjs",
+    "test:wiki-tata": "node --test tests/wiki-tata-assets.test.mjs tests/dec25-tata-protocol.test.mjs",
     "generate:zombie-rush-schedule": "node scripts/generate-zombie-rush-schedule.mjs",
     "test:zombie-rush-schedule": "node --test tests/zombie-rush-schedule.test.mjs",
     "test:chip-supplement": "node --test tests/chip-supplement-20261122.test.mjs",

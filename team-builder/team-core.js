@@ -108,6 +108,51 @@ export const ZOMBIE_PROTOCOLS = Object.freeze({
   'top-contender': 'Top Contender', 'water-ban': 'Water Ban', 'fire-ban': 'Fire Ban',
   'grass-ban': 'Grass Ban', 'rock-ban': 'Rock Ban', 'lightning-ban': 'Lightning Ban'
 });
+// Pioneer measurements (2026-12-09), not validated live Japanese values.
+// https://monsaba.com/wiki/update-0541
+const PROTOCOL_EFFECT_JA = Object.freeze({
+  standard: '特別な補正なし',
+  'might-of-many': '編成候補20体・自軍の攻撃／防御／HP +15%',
+  'pack-light': '編成候補10体・自軍の攻撃／防御／HP −5%',
+  'aggressive-therapy': '与回復 −18% ／ 与ダメージ +18%',
+  'shield-powered': 'シールドなし：与ダメージ −6% ／ あり：+24%',
+  'boss-focus': '通常ゾンビへのダメージ −8% ／ ボスへのダメージ +24%（2人の効果は重複しない）',
+  'top-contender': '編成1枠目：エナジー消費 +10%、出現率上昇、攻撃／防御／HP +30%',
+  'water-ban': '水属性は配置不可 ／ その他の属性の与ダメージ +18%',
+  'fire-ban': '火属性は配置不可 ／ その他の属性の与ダメージ +18%',
+  'grass-ban': '草属性は配置不可 ／ その他の属性の与ダメージ +18%',
+  'rock-ban': '岩属性は配置不可 ／ その他の属性の与ダメージ +18%',
+  'lightning-ban': '雷属性は配置不可 ／ その他の属性の与ダメージ +18%'
+});
+const PROTOCOL_EFFECT_EN = Object.freeze({
+  standard: 'No special modifier',
+  'might-of-many': '20 lineup candidates; allied ATK/DEF/HP +15%',
+  'pack-light': '10 lineup candidates; allied ATK/DEF/HP −5%',
+  'aggressive-therapy': 'Healing dealt −18%; damage dealt +18%',
+  'shield-powered': 'Damage dealt without shield −6%; with shield +24%',
+  'boss-focus': 'Normal zombie damage −8%; boss damage +24%; does not stack across two players',
+  'top-contender': 'First lineup slot: energy cost +10%, more frequent selection, ATK/DEF/HP +30%',
+  'water-ban': 'No water placements; other elements deal +18% damage',
+  'fire-ban': 'No fire placements; other elements deal +18% damage',
+  'grass-ban': 'No grass placements; other elements deal +18% damage',
+  'rock-ban': 'No rock placements; other elements deal +18% damage',
+  'lightning-ban': 'No lightning placements; other elements deal +18% damage'
+});
+const PROTOCOL_EFFECT_ZH = Object.freeze({
+  standard: '无额外效果',
+  'might-of-many': '20个候选塔塔；攻击／防御／生命 +15%',
+  'pack-light': '10个候选塔塔；攻击／防御／生命 −5%',
+  'aggressive-therapy': '输出治疗 −18%；伤害 +18%',
+  'shield-powered': '无护盾伤害 −6%；有护盾伤害 +24%',
+  'boss-focus': '普通僵尸伤害 −8%；首领伤害 +24%；双人效果不叠加',
+  'top-contender': '编队首位：能量消耗 +10%，更容易出现，攻击／防御／生命 +30%',
+  'water-ban': '禁止部署水属性；其他属性伤害 +18%',
+  'fire-ban': '禁止部署火属性；其他属性伤害 +18%',
+  'grass-ban': '禁止部署草属性；其他属性伤害 +18%',
+  'rock-ban': '禁止部署岩属性；其他属性伤害 +18%',
+  'lightning-ban': '禁止部署雷属性；其他属性伤害 +18%'
+});
+export const protocolEffect = (id, locale = 'ja') => (locale === 'en' ? PROTOCOL_EFFECT_EN : locale === 'zh-CN' ? PROTOCOL_EFFECT_ZH : PROTOCOL_EFFECT_JA)[id] || '';
 export const protocolLabel = (locale) => locale === 'ja' ? 'プロトコル' : locale === 'zh-CN' ? '协议' : 'Protocol';
 const validProtocol = (id) => typeof id === 'string' && Object.hasOwn(ZOMBIE_PROTOCOLS, id);
 const sanitizeProtocols = (value) => Object.fromEntries(PLAYER_IDS.map((id) => [id, validProtocol(value?.[id]) ? value[id] : null]));
@@ -746,6 +791,9 @@ export function stageImageFor(family, stage, imageByFamily) {
   const requested = familyImages?.forms?.find((image) => Number(image.stage) === Number(stage));
   if (requested?.status === 'verified' && requested.src)
     return requested;
+  // New families with only a partial authorized image set must not portray a
+  // different evolution as the selected form. Keep legacy fallback behavior.
+  if (requested?.fallback === 'none') return null;
   const fallback = familyImages?.stage1;
   return fallback?.status === 'verified' && fallback.src ? fallback : null;
 }

@@ -8,7 +8,7 @@ import {
   emptyTeam, cloneTeam, sanitizeTeam, loadTeams, loadDraft, saveDraft, saveTeamList, upsertTeam, loadModeDrafts, saveModeDrafts, switchModeDraft,
   placementIssue, placeMember, randomPlacementIndex, copyMemberToPlayer, togglePlayerChip, removeMember, moveMember, setPlayerUnlock, playerCount, playerLimit, activePlayerIds,
   levelLimit, encodeTeam, decodeTeam, teamText, stageImageFor, formationExportTitle, formationContextLabel, BOSS_RALLY_OPTIONS, DOJO_OPTIONS,
-  FREE_SLOT_KIND, freeSlot, freeSlotCount, tataCount, PICKER_POSITIONS, pickerOrder, ZOMBIE_PROTOCOLS, protocolLabel
+  FREE_SLOT_KIND, freeSlot, freeSlotCount, tataCount, PICKER_POSITIONS, pickerOrder, ZOMBIE_PROTOCOLS, protocolLabel, protocolEffect
 } from './team-core.js';
 
 const $ = (selector) => document.querySelector(selector);
@@ -534,7 +534,9 @@ function renderProtocols() {
   node.innerHTML = PLAYER_IDS.map((id) => {
     const options = Object.entries(ZOMBIE_PROTOCOLS).map(([key, name]) =>
       '<option value="' + key + '"' + (team.protocols[id] === key ? ' selected' : '') + '>' + esc(name) + '</option>').join('');
-    return '<label class="grow">P' + id + ' ' + protocolLabel(locale) + '<select data-protocol-player="' + id + '"><option value="">' + unset + '</option>' + options + '</select></label>';
+    const effect = protocolEffect(team.protocols[id], locale);
+    const basis = locale === 'en' ? 'Pioneer preview — live values not independently checked' : locale === 'zh-CN' ? '先行版资料，正式服数值待核实' : '先行版の参考値（現行版との照合待ち）';
+    return '<label class="grow is-player-' + id + '">P' + id + ' ' + protocolLabel(locale) + '<select data-protocol-player="' + id + '"><option value="">' + unset + '</option>' + options + '</select>' + (effect ? '<small class="section-note" data-protocol-effect="' + id + '">' + esc(effect) + '<br>' + esc(basis) + '</small>' : '') + '</label>';
   }).join('');
 }
 

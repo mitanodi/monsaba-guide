@@ -1,7 +1,7 @@
 # A8広告配置監査
 
 生成元: `data/monetization.json` / `data/affiliate-offers.json`
-対象: 公開HTML 146ページ（404を含む）
+対象: 公開HTML 148ページ（404を含む）
 監査日: 2026-08-28
 
 ## Before
@@ -121,6 +121,7 @@
 | https://monster-survival.com/tata/nenbutsuhebi/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/nusuke/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/pakuma/ | 0 | — | — | — | 非表示 |
+| https://monster-survival.com/tata/papitsu/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/potakage/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/pupunku/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/purabi/ | 0 | — | — | — | 非表示 |
@@ -131,6 +132,7 @@
 | https://monster-survival.com/tata/sabooru/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/satorissamu/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/shaipu/ | 0 | — | — | — | 非表示 |
+| https://monster-survival.com/tata/sherupa/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/shiiparusu/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/shizukuchou/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/sukedako/ | 0 | — | — | — | 非表示 |
@@ -278,6 +280,7 @@
 | https://monster-survival.com/tata/nenbutsuhebi/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/nusuke/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/pakuma/ | 0 | — | — | — | 非表示 |
+| https://monster-survival.com/tata/papitsu/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/potakage/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/pupunku/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/purabi/ | 0 | — | — | — | 非表示 |
@@ -288,6 +291,7 @@
 | https://monster-survival.com/tata/sabooru/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/satorissamu/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/shaipu/ | 0 | — | — | — | 非表示 |
+| https://monster-survival.com/tata/sherupa/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/shiiparusu/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/shizukuchou/ | 0 | — | — | — | 非表示 |
 | https://monster-survival.com/tata/sukedako/ | 0 | — | — | — | 非表示 |

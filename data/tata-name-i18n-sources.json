@@ -24,11 +24,11 @@
     }
   },
   "summary": {
-    "canonicalForms": 258,
+    "canonicalForms": 266,
     "englishConfirmed": 242,
     "simplifiedChineseConfirmed": 236,
     "bothConfirmed": 236,
-    "needsReview": 22
+    "needsReview": 30
   },
   "forms": [
     {
@@ -4202,6 +4202,222 @@
         }
       },
       "checkedAt": "2026-11-20"
+    },
+    {
+      "familyId": "papitsu",
+      "stage": 1,
+      "japaneseName": "パピツ",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "papitsu:T1",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "familyId": "papitsu",
+      "stage": 2,
+      "japaneseName": "ワンピツ",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "papitsu:T2",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "familyId": "papitsu",
+      "stage": 3,
+      "japaneseName": "ペンシロング",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "papitsu:T3",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "familyId": "papitsu",
+      "stage": 4,
+      "japaneseName": "ダックスカール",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "papitsu:T4",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "familyId": "sherupa",
+      "stage": 1,
+      "japaneseName": "シェルパ",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "sherupa:T1",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "familyId": "sherupa",
+      "stage": 2,
+      "japaneseName": "パルーチェ",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "sherupa:T2",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "familyId": "sherupa",
+      "stage": 3,
+      "japaneseName": "ソプラリア",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "sherupa:T3",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "familyId": "sherupa",
+      "stage": 4,
+      "japaneseName": "オペラグーナ",
+      "englishName": null,
+      "simplifiedChineseName": null,
+      "confidence": "pending-official",
+      "sourceType": "supplemental-evidence",
+      "japaneseEvidence": {
+        "sourceType": "public_wiki_name",
+        "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+        "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+        "recordId": "sherupa:T4",
+        "checkedAt": "2026-12-25"
+      },
+      "localizedEvidence": {
+        "en": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        },
+        "zh-CN": {
+          "status": "pending",
+          "reason": "official-localized-name-not-obtained"
+        }
+      },
+      "checkedAt": "2026-12-25"
     }
   ]
 }

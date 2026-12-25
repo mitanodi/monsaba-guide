@@ -2,8 +2,8 @@
   "version": 1,
   "asOf": "2026-09-05",
   "totals": {
-    "pages": 435,
-    "indexable": 390,
+    "pages": 441,
+    "indexable": 396,
     "brokenLinks": 0,
     "brokenImages": 0,
     "structuralIssues": 0,
@@ -1170,6 +1170,16 @@
       "reasons": []
     },
     {
+      "route": "/en/tata/papitsu/",
+      "verified": "2026-09-01",
+      "ageDays": 4,
+      "category": "evergreen",
+      "priority": "LOW",
+      "status": "verified",
+      "reviewRequired": false,
+      "reasons": []
+    },
+    {
       "route": "/en/tata/potakage/",
       "verified": "2026-08-24",
       "ageDays": 12,
@@ -1266,6 +1276,16 @@
       "category": "evergreen",
       "priority": "LOW",
       "status": "partial",
+      "reviewRequired": false,
+      "reasons": []
+    },
+    {
+      "route": "/en/tata/sherupa/",
+      "verified": "2026-09-01",
+      "ageDays": 4,
+      "category": "evergreen",
+      "priority": "LOW",
+      "status": "verified",
       "reviewRequired": false,
       "reasons": []
     },
@@ -2330,6 +2350,16 @@
       "reasons": []
     },
     {
+      "route": "/tata/papitsu/",
+      "verified": "2026-09-01",
+      "ageDays": 4,
+      "category": "evergreen",
+      "priority": "LOW",
+      "status": "verified",
+      "reviewRequired": false,
+      "reasons": []
+    },
+    {
       "route": "/tata/potakage/",
       "verified": "2026-08-24",
       "ageDays": 12,
@@ -2426,6 +2456,16 @@
       "category": "evergreen",
       "priority": "LOW",
       "status": "partial",
+      "reviewRequired": false,
+      "reasons": []
+    },
+    {
+      "route": "/tata/sherupa/",
+      "verified": "2026-09-01",
+      "ageDays": 4,
+      "category": "evergreen",
+      "priority": "LOW",
+      "status": "verified",
       "reviewRequired": false,
       "reasons": []
     },
@@ -3610,6 +3650,16 @@
       "reasons": []
     },
     {
+      "route": "/zh-cn/tata/papitsu/",
+      "verified": "2026-09-01",
+      "ageDays": 4,
+      "category": "evergreen",
+      "priority": "LOW",
+      "status": "verified",
+      "reviewRequired": false,
+      "reasons": []
+    },
+    {
       "route": "/zh-cn/tata/potakage/",
       "verified": "2026-08-24",
       "ageDays": 12,
@@ -3706,6 +3756,16 @@
       "category": "evergreen",
       "priority": "LOW",
       "status": "partial",
+      "reviewRequired": false,
+      "reasons": []
+    },
+    {
+      "route": "/zh-cn/tata/sherupa/",
+      "verified": "2026-09-01",
+      "ageDays": 4,
+      "category": "evergreen",
+      "priority": "LOW",
+      "status": "verified",
       "reviewRequired": false,
       "reasons": []
     },
@@ -4159,7 +4219,7 @@
       },
       {
         "file": "team-builder/team-builder.js",
-        "bytes": 99528
+        "bytes": 99989
       },
       {
         "file": "team-builder/community/community.js",

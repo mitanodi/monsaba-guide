@@ -3,8 +3,8 @@
     "screenshotTotal": 668,
     "processedRange": "IMG_6242〜IMG_6910",
     "processedScreenshotCount": 668,
-    "familyCount": 70,
-    "monsterCount": 258,
+    "familyCount": 72,
+    "monsterCount": 266,
     "status": "all_user_screenshots_processed",
     "nonIndexScreenshots": [
       "IMG_6272.png",
@@ -85,10 +85,11 @@
       "evidence": "data/user-tata-evidence-2026-10-06.json"
     },
     "latestWikiSupplement": {
-      "checkedAt": "2026-11-20",
-      "evidence": "data/wiki-tata-evidence-2026-11-20.json",
+      "checkedAt": "2026-12-25",
+      "evidence": "data/wiki-tata-evidence-2026-12-25.json",
       "scope": [
-        "hikoko"
+        "papitsu",
+        "sherupa"
       ]
     }
   },
@@ -19217,6 +19218,624 @@
         "ヒコケコ",
         "ヒコケコッコ",
         "フェニコケコッコ"
+      ],
+      "tierMakerStages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "papitsu",
+      "familyName": "パピツ",
+      "attribute": "岩",
+      "attributeEvidence": {
+        "sourceType": "official_store",
+        "sourceUrl": "https://apps.apple.com/jp/app/id6741567125",
+        "checkedAt": "2026-12-25"
+      },
+      "verification": {
+        "names": "public-wiki-confirmed",
+        "implementation": "official-store-confirmed",
+        "checkedAt": "2026-12-25"
+      },
+      "evolutions": [
+        {
+          "stage": 1,
+          "name": "パピツ",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": "assets/official/tata/papitsu/t1-512.webp",
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "imageEvidence": {
+            "sourceType": "official_creator_asset_update",
+            "sourceFilename": "パピツ_Sharpup.png",
+            "sourceUrl": "https://drive.google.com/file/d/1uoeVLFmf9nn1kjZz2jx-m-1U2wMA19f6/view",
+            "sourceSha256": "c5d98bd34a3ad356fde2f082fd9c3c844f53386448c60cbf35c9979b54f15cd1",
+            "sourceWidth": 400,
+            "sourceHeight": 400,
+            "checkedAt": "2026-12-25",
+            "permissionEvidence": "docs/evidence/official-response-2026-09-05.md",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "papitsu:T1"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "papitsu:T1",
+            "checkedAt": "2026-12-25"
+          }
+        },
+        {
+          "stage": 2,
+          "name": "ワンピツ",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": null,
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "papitsu:T2",
+            "checkedAt": "2026-12-25"
+          }
+        },
+        {
+          "stage": 3,
+          "name": "ペンシロング",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": null,
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "papitsu:T3",
+            "checkedAt": "2026-12-25"
+          }
+        },
+        {
+          "stage": 4,
+          "name": "ダックスカール",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": null,
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "papitsu:T4",
+            "checkedAt": "2026-12-25"
+          }
+        }
+      ],
+      "skills": [
+        {
+          "stage": 1,
+          "name": "鉛筆スクラッチ",
+          "summary": "短射程の貫通鉛筆。距離とともに威力が落ち、4回ごとの消しゴムで敵の強化を解除する。",
+          "stats": [
+            {
+              "label": "鉛筆ダメージ倍率",
+              "value": "160%"
+            },
+            {
+              "label": "クールダウン",
+              "value": "3秒"
+            },
+            {
+              "label": "距離減衰の間隔",
+              "value": "2.4マス"
+            },
+            {
+              "label": "減衰量",
+              "value": "攻撃力40%"
+            },
+            {
+              "label": "消しゴムの頻度",
+              "value": "攻撃4回ごと"
+            },
+            {
+              "label": "消しゴムダメージ倍率",
+              "value": "180%"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "55%"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 2,
+          "name": "鉛筆ショット",
+          "summary": "貫通鉛筆と消しゴムで攻撃。距離によって鉛筆の威力が減る。",
+          "stats": [
+            {
+              "label": "鉛筆ダメージ倍率",
+              "value": "160%"
+            },
+            {
+              "label": "クールダウン",
+              "value": "3秒"
+            },
+            {
+              "label": "距離減衰の間隔",
+              "value": "2.4マス"
+            },
+            {
+              "label": "減衰量",
+              "value": "攻撃力40%"
+            },
+            {
+              "label": "消しゴムの頻度",
+              "value": "攻撃4回ごと"
+            },
+            {
+              "label": "消しゴムダメージ倍率",
+              "value": "180%"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "55%"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 3,
+          "name": "鉛筆アーク",
+          "summary": "貫通鉛筆で距離減衰と重複する防御低下を付与し、消しゴムで敵の強化を解除する。",
+          "stats": [
+            {
+              "label": "鉛筆ダメージ倍率",
+              "value": "160%"
+            },
+            {
+              "label": "クールダウン",
+              "value": "3秒"
+            },
+            {
+              "label": "距離減衰の間隔",
+              "value": "2.4マス"
+            },
+            {
+              "label": "減衰量",
+              "value": "攻撃力40%"
+            },
+            {
+              "label": "消しゴムの頻度",
+              "value": "攻撃4回ごと"
+            },
+            {
+              "label": "消しゴムダメージ倍率",
+              "value": "180%"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "55%"
+            },
+            {
+              "label": "防御低下／スタック",
+              "value": "6%"
+            },
+            {
+              "label": "最大スタック",
+              "value": "4"
+            },
+            {
+              "label": "持続",
+              "value": "8秒"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 4,
+          "name": "鉛筆エッジ",
+          "summary": "貫通鉛筆と消しゴムに加え、重複する防御低下と岩のオーラを持つ。",
+          "stats": [
+            {
+              "label": "鉛筆ダメージ倍率",
+              "value": "160%"
+            },
+            {
+              "label": "クールダウン",
+              "value": "3秒"
+            },
+            {
+              "label": "距離減衰の間隔",
+              "value": "2.4マス"
+            },
+            {
+              "label": "減衰量",
+              "value": "攻撃力40%"
+            },
+            {
+              "label": "消しゴムの頻度",
+              "value": "攻撃4回ごと"
+            },
+            {
+              "label": "消しゴムダメージ倍率",
+              "value": "180%"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "55%"
+            },
+            {
+              "label": "防御低下／スタック",
+              "value": "6%"
+            },
+            {
+              "label": "最大スタック",
+              "value": "4"
+            },
+            {
+              "label": "持続",
+              "value": "8秒"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        }
+      ],
+      "searchAliases": [
+        "パピツ",
+        "ワンピツ",
+        "ペンシロング",
+        "ダックスカール"
+      ],
+      "tierMakerStages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "sherupa",
+      "familyName": "シェルパ",
+      "attribute": "水",
+      "attributeEvidence": {
+        "sourceType": "official_store",
+        "sourceUrl": "https://apps.apple.com/jp/app/id6741567125",
+        "checkedAt": "2026-12-25"
+      },
+      "verification": {
+        "names": "public-wiki-confirmed",
+        "implementation": "official-store-confirmed",
+        "checkedAt": "2026-12-25"
+      },
+      "evolutions": [
+        {
+          "stage": 1,
+          "name": "シェルパ",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": null,
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "sherupa:T1",
+            "checkedAt": "2026-12-25"
+          }
+        },
+        {
+          "stage": 2,
+          "name": "パルーチェ",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": null,
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "sherupa:T2",
+            "checkedAt": "2026-12-25"
+          }
+        },
+        {
+          "stage": 3,
+          "name": "ソプラリア",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": null,
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "sherupa:T3",
+            "checkedAt": "2026-12-25"
+          }
+        },
+        {
+          "stage": 4,
+          "name": "オペラグーナ",
+          "nameEn": null,
+          "nameZhHans": null,
+          "image": null,
+          "source": "data/wiki-tata-evidence-2026-12-25.json",
+          "nameVerification": {
+            "en": "pending",
+            "zh-CN": "pending"
+          },
+          "nameEvidence": {
+            "sourceType": "public_wiki_name",
+            "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+            "manifest": "data/wiki-tata-evidence-2026-12-25.json",
+            "recordId": "sherupa:T4",
+            "checkedAt": "2026-12-25"
+          }
+        }
+      ],
+      "skills": [
+        {
+          "stage": 1,
+          "name": "シェルソング",
+          "summary": "開幕中は歌で範囲攻撃し、味方の火力を高める。閉幕中は攻撃を止め、防御が上がる。",
+          "stats": [
+            {
+              "label": "ダメージ倍率",
+              "value": "155%"
+            },
+            {
+              "label": "ダメージ間隔",
+              "value": "3秒"
+            },
+            {
+              "label": "開幕",
+              "value": "12秒"
+            },
+            {
+              "label": "閉幕",
+              "value": "8秒"
+            },
+            {
+              "label": "味方スキル1回の閉幕短縮",
+              "value": "0.5秒"
+            },
+            {
+              "label": "最短閉幕",
+              "value": "4秒"
+            },
+            {
+              "label": "防御上昇",
+              "value": "35%"
+            },
+            {
+              "label": "開幕与ダメージ上昇",
+              "value": "20%"
+            },
+            {
+              "label": "開幕バフ持続",
+              "value": "4秒"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "65%"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 2,
+          "name": "パールソング",
+          "summary": "開幕中の範囲攻撃と強化に、味方1体のスキルに連動する追加攻撃が加わる。",
+          "stats": [
+            {
+              "label": "ダメージ倍率",
+              "value": "155%"
+            },
+            {
+              "label": "ダメージ間隔",
+              "value": "3秒"
+            },
+            {
+              "label": "開幕",
+              "value": "12秒"
+            },
+            {
+              "label": "閉幕",
+              "value": "8秒"
+            },
+            {
+              "label": "味方スキル1回の閉幕短縮",
+              "value": "0.5秒"
+            },
+            {
+              "label": "最短閉幕",
+              "value": "4秒"
+            },
+            {
+              "label": "防御上昇",
+              "value": "35%"
+            },
+            {
+              "label": "開幕与ダメージ上昇",
+              "value": "20%"
+            },
+            {
+              "label": "開幕バフ持続",
+              "value": "4秒"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "65%"
+            },
+            {
+              "label": "追加範囲攻撃倍率",
+              "value": "155%"
+            },
+            {
+              "label": "最大発動",
+              "value": "5回"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 3,
+          "name": "コーラルソング",
+          "summary": "味方1体とつながって回復を分け合い、対象のスキルに連動した範囲攻撃を発生させる。",
+          "stats": [
+            {
+              "label": "ダメージ倍率",
+              "value": "155%"
+            },
+            {
+              "label": "ダメージ間隔",
+              "value": "3秒"
+            },
+            {
+              "label": "開幕",
+              "value": "12秒"
+            },
+            {
+              "label": "閉幕",
+              "value": "8秒"
+            },
+            {
+              "label": "味方スキル1回の閉幕短縮",
+              "value": "0.5秒"
+            },
+            {
+              "label": "最短閉幕",
+              "value": "4秒"
+            },
+            {
+              "label": "防御上昇",
+              "value": "35%"
+            },
+            {
+              "label": "開幕与ダメージ上昇",
+              "value": "20%"
+            },
+            {
+              "label": "開幕バフ持続",
+              "value": "4秒"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "65%"
+            },
+            {
+              "label": "追加範囲攻撃倍率",
+              "value": "155%"
+            },
+            {
+              "label": "最大発動",
+              "value": "5回"
+            },
+            {
+              "label": "回復共有",
+              "value": "80%"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        },
+        {
+          "stage": 4,
+          "name": "確認待ち",
+          "summary": "ソプラリア同様に味方との連動・回復共有と範囲攻撃を持ち、水のオーラを展開する。T4の日本語スキル名は照合待ち。",
+          "stats": [
+            {
+              "label": "ダメージ倍率",
+              "value": "155%"
+            },
+            {
+              "label": "ダメージ間隔",
+              "value": "3秒"
+            },
+            {
+              "label": "開幕",
+              "value": "12秒"
+            },
+            {
+              "label": "閉幕",
+              "value": "8秒"
+            },
+            {
+              "label": "味方スキル1回の閉幕短縮",
+              "value": "0.5秒"
+            },
+            {
+              "label": "最短閉幕",
+              "value": "4秒"
+            },
+            {
+              "label": "防御上昇",
+              "value": "35%"
+            },
+            {
+              "label": "開幕与ダメージ上昇",
+              "value": "20%"
+            },
+            {
+              "label": "開幕バフ持続",
+              "value": "4秒"
+            },
+            {
+              "label": "対タタ倍率",
+              "value": "65%"
+            },
+            {
+              "label": "追加範囲攻撃倍率",
+              "value": "155%"
+            },
+            {
+              "label": "最大発動",
+              "value": "5回"
+            },
+            {
+              "label": "回復共有",
+              "value": "80%"
+            }
+          ],
+          "source": "data/wiki-tata-evidence-2026-12-25.json"
+        }
+      ],
+      "searchAliases": [
+        "シェルパ",
+        "パルーチェ",
+        "ソプラリア",
+        "オペラグーナ"
       ],
       "tierMakerStages": [
         1,

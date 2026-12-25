@@ -3785,10 +3785,322 @@
           "status": "externally_confirmed"
         }
       ]
+    },
+    "papitsu": {
+      "familyId": "papitsu",
+      "sourceType": "public_wiki",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+      "verifiedAt": "2026-12-25",
+      "status": "externally_confirmed",
+      "skills": [
+        {
+          "level": 3,
+          "name": "シャープアップ",
+          "description": "前方に鉛筆削りを置き、通る飛び道具にミニ鉛筆を追加。自身の鉛筆は射程と威力が伸びる。",
+          "verificationStatus": "externally_confirmed",
+          "values": [
+            {
+              "label": "発動間隔",
+              "value": "7〜9秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "持続",
+              "value": "5.5秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "ミニ鉛筆倍率",
+              "value": "100%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "飛距離増加",
+              "value": "25%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "鉛筆倍率増加",
+              "value": "攻撃力35%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            }
+          ],
+          "unknownFields": [
+            "最新ゲーム内データとの独立照合"
+          ],
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+          "verifiedAt": "2026-12-25",
+          "status": "externally_confirmed"
+        },
+        {
+          "level": 5,
+          "name": "削りカスポイッ",
+          "description": "鉛筆削りの左右に削りカスをまき、敵にダメージと減速を与える。削りがなければ召喚する。",
+          "verificationStatus": "externally_confirmed",
+          "values": [
+            {
+              "label": "発動間隔",
+              "value": "12〜16秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "削り持続",
+              "value": "8秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "ダメージ倍率",
+              "value": "500%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "減速",
+              "value": "30%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "減速持続",
+              "value": "3秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            }
+          ],
+          "unknownFields": [
+            "最新ゲーム内データとの独立照合"
+          ],
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+          "verifiedAt": "2026-12-25",
+          "status": "externally_confirmed"
+        },
+        {
+          "level": 7,
+          "name": "飛び出すスケッチ",
+          "description": "正面1マスの味方をコピーしてスキルを継承するタタを召喚。時間経過・模写回数によりHPが減る。",
+          "verificationStatus": "externally_confirmed",
+          "values": [
+            {
+              "label": "クールダウン",
+              "value": "54〜66秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "ATK継承",
+              "value": "90%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "DEF継承",
+              "value": "90%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "HP継承",
+              "value": "100%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "初期HP減少",
+              "value": "0.5%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "模写1回ごとの初期減少増加",
+              "value": "2%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "減少間隔",
+              "value": "1秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "毎回の減少量増加",
+              "value": "0.5%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "最大持続",
+              "value": "35秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+              "verifiedAt": "2026-12-25"
+            }
+          ],
+          "unknownFields": [
+            "最新ゲーム内データとの独立照合"
+          ],
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/191.html",
+          "verifiedAt": "2026-12-25",
+          "status": "externally_confirmed"
+        }
+      ]
+    },
+    "sherupa": {
+      "familyId": "sherupa",
+      "sourceType": "public_wiki",
+      "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+      "verifiedAt": "2026-12-25",
+      "status": "externally_confirmed",
+      "skills": [
+        {
+          "level": 3,
+          "name": "君に捧ぐ波音",
+          "description": "自身が強化を受けると確率で範囲攻撃し、仲間の攻撃力を上げる。",
+          "verificationStatus": "externally_confirmed",
+          "values": [
+            {
+              "label": "ダメージ倍率",
+              "value": "260%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "発動確率",
+              "value": "50%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "攻撃力増加",
+              "value": "20%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "持続",
+              "value": "5秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            }
+          ],
+          "unknownFields": [
+            "最新ゲーム内データとの独立照合"
+          ],
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+          "verifiedAt": "2026-12-25",
+          "status": "externally_confirmed"
+        },
+        {
+          "level": 5,
+          "name": "ゲスト出演",
+          "description": "一定間隔で編成済み・未配置のタタ1体をスペシャルゲストとして呼び、アクセサリーと一部の能力を継承させる。",
+          "verificationStatus": "externally_confirmed",
+          "values": [
+            {
+              "label": "発動間隔",
+              "value": "16〜20秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "持続",
+              "value": "8秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "ATK継承",
+              "value": "120%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "DEF継承",
+              "value": "80%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "HP継承",
+              "value": "100%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            }
+          ],
+          "unknownFields": [
+            "最新ゲーム内データとの独立照合"
+          ],
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+          "verifiedAt": "2026-12-25",
+          "status": "externally_confirmed"
+        },
+        {
+          "level": 7,
+          "name": "泡のカーテンコール",
+          "description": "サンゴに変化して前方に泡を展開。敵が触れると攻撃・減速が発生し、元に戻った後は短時間無敵になる。",
+          "verificationStatus": "externally_confirmed",
+          "values": [
+            {
+              "label": "ダメージ倍率",
+              "value": "450%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "クールダウン",
+              "value": "16〜22秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "泡の持続",
+              "value": "10秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "減速",
+              "value": "30%",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "減速持続",
+              "value": "3秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            },
+            {
+              "label": "無敵",
+              "value": "4秒",
+              "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+              "verifiedAt": "2026-12-25"
+            }
+          ],
+          "unknownFields": [
+            "最新ゲーム内データとの独立照合"
+          ],
+          "sourceType": "public_wiki",
+          "sourceUrl": "https://w.atwiki.jp/monstersurvival/pages/198.html",
+          "verifiedAt": "2026-12-25",
+          "status": "externally_confirmed"
+        }
+      ]
     }
   },
   "count": {
-    "families": 66,
-    "skills": 198
+    "families": 68,
+    "skills": 204
   }
 }
